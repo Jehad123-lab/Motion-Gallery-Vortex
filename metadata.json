@@ -1,0 +1,5 @@
+{
+  "name": "Motion Gallery Vortex",
+  "description": "An immersive web application displaying a vortex of rotating images around a central text, creating a dynamic and captivating visual experience inspired by the provided video.",
+  "requestFramePermissions": []
+}

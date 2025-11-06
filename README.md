@@ -1,11 +1,37 @@
-<div align="center">
+# Motion Gallery Vortex
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An immersive web application displaying a "black hole" effect where images are pulled from the edges of the screen towards a central point. This project is built with React, Framer Motion for animations, and styled using a CSS-in-JS approach.
 
-  <h1>Built with AI Studio</h2>
+## ELI10 TLDR
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+It's like a space movie where pictures fly out of the dark and get sucked into a tiny spot in the middle, over and over.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Directory Structure
 
-</div>
+```
+.
+├── Asset/
+│   ├── Font/
+│   ├── Image/
+│   ├── Model/
+│   ├── SVG/
+│   └── Video/
+├── components/
+│   └── App/
+│       └── VortexGallery.tsx
+├── App.tsx
+├── bugReport.md
+├── index.html
+├── index.tsx
+├── importmap.js
+├── metadata.json
+├── noteBook.md
+└── README.md
+```
+
+## How It Works
+
+- **React & Framer Motion**: The core of the application is built with React. Animations are handled declaratively using Framer Motion.
+- **Dynamic Properties**: Each image is assigned random properties (starting position, speed, delay) to create a chaotic, organic effect.
+- **CSS-in-JS**: All styling is handled within JavaScript components, ensuring styles are scoped and co-located with their components.
+- **Modular Architecture**: The main visual component (`VortexGallery`) is separated from the main `App` shell for better organization.
